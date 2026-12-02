@@ -4,6 +4,7 @@
 
 ## 1. From the URL to the function
 
+
 A classmate calls `${API}books/pg74.txt` and gets an error. To help, you need to know which Lambda function answered the request. In the **AWS Console**, open **API Gateway** → **APIs** → `book-analyzer` → **Resources**, click the `GET` method under `/books/{key}`, and look at its **Integration request**: the setting that tells API Gateway where to pass the request.
 
 Take a screenshot that shows the integration request and the Lambda function it names, and save it as `results/api-gateway.png`.
@@ -14,4 +15,4 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+The Lambda function is book-analyzer-dev. Chalice created this function to handle HTTP requests from API Gateway, while book-analyzer-dev-analyze_new_book from Lab 07 was designed to process new books when triggered by an S3 event. They serve different purposes and handle different types of events.
